@@ -1,0 +1,33 @@
+config:
+  target: "http://localhost:3000"
+  phases:
+    - duration: 60
+      arrivalRate: 5
+      rampTo: 20
+      name: "Ramping up the load"
+  defaults:
+    headers:
+      User-Agent: "Artillery Load Test"
+
+scenarios:
+  - name: "Browse Bible"
+    flow:
+      - get:
+          url: "/"
+      - think: 5
+      - get:
+          url: "/bible"
+      - think: 10
+      - get:
+          url: "/bible/Genesis/1"
+  - name: "Perform Exegesis"
+    flow:
+      - get:
+          url: "/exegesis"
+      - think: 5
+      - post:
+          url: "/api/exegesis"
+          json:
+            text: "In the beginning God created the heavens and the earth."
+      - think: 15
+

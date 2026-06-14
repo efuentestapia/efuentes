@@ -1,0 +1,24 @@
+exegesis-bible-software/
+├── src/
+│   ├── electron/
+│   │   ├── main.js
+│   │   ├── preload.js
+│   │   └── windowsVersion.js
+│   ├── models/
+│   │   └── ai/
+│   │       ├── nlp/
+│   │       │   ├── tokenizer.ts
+│   │       │   └── sentimentAnalysis.ts
+│   │       └── exegesis/
+│   │           └── themeExtraction.ts
+│   ├── services/
+│   │   ├── api.ts
+│   │   ├── aiService.ts
+│   │   └── syncService.ts
+│   ├── components/
+│   ├── pages/
+│   └── styles/
+├── public/
+├── docs/
+└── package.json
+

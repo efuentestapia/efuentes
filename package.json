@@ -1,0 +1,92 @@
+{
+  "name": "exegesis-bible-software",
+  "version": "1.0.0",
+  "description": "Advanced Bible study software for Windows",
+  "main": "src/electron/main.js",
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "dist": "electron-builder",
+    "electron": "electron .",
+    "pack": "electron-builder --dir",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@aws-sdk/credential-providers": "latest",
+    "@huggingface/inference": "latest",
+    "@mongodb-js/zstd": "latest",
+    "@tensorflow/tfjs": "latest",
+    "@tensorflow/tfjs-backend-webgl": "latest",
+    "@tensorflow/tfjs-converter": "latest",
+    "@tensorflow/tfjs-core": "latest",
+    "@testing-library/dom": "latest",
+    "@testing-library/jest-dom": "latest",
+    "@testing-library/react": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "canvas": "latest",
+    "chart.js": "latest",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "crypto-js": "latest",
+    "d3": "latest",
+    "d3-cloud": "latest",
+    "dexie": "latest",
+    "dotenv": "latest",
+    "electron-is-dev": "^2.0.0",
+    "gcp-metadata": "latest",
+    "idb": "latest",
+    "jsdom": "latest",
+    "kerberos": "latest",
+    "leaflet": "latest",
+    "lucide-react": "^0.454.0",
+    "mongodb": "latest",
+    "mongodb-client-encryption": "latest",
+    "next": "^12.0.0",
+    "node-fetch": "latest",
+    "node-gyp": "latest",
+    "onnxruntime-web": "latest",
+    "python-shell": "latest",
+    "react": "^17.0.2",
+    "react-chartjs-2": "latest",
+    "react-dom": "^17.0.2",
+    "react-error-boundary": "latest",
+    "react-helmet": "latest",
+    "react-leaflet": "latest",
+    "react-router-dom": "latest",
+    "react-virtualized-auto-sizer": "latest",
+    "react-window": "latest",
+    "snappy": "latest",
+    "socks": "latest",
+    "sqlite3": "latest",
+    "tailwind-merge": "^2.5.5",
+    "tailwindcss-animate": "^1.0.7",
+    "winston": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "electron": "^15.0.0",
+    "electron-builder": "^22.11.7",
+    "postcss": "^8.5",
+    "typescript": "^5"
+  },
+  "build": {
+    "appId": "com.exegesis.biblesoftware",
+    "productName": "Exegesis Bible Software",
+    "files": [
+      "src/**/*",
+      "out/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "public/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

@@ -1,0 +1,31 @@
+Archivos y carpetas que pueden ser eliminados para mantener el proyecto limpio:
+
+1. .next/
+   - Descripción: Caché y archivos de compilación de Next.js
+   - Acción: Puede ser eliminado antes de una nueva compilación
+   - Comando: rm -rf .next
+
+2. dist/
+   - Descripción: Archivos de distribución de Electron (si existe)
+   - Acción: Puede ser eliminado antes de un nuevo empaquetado
+   - Comando: rm -rf dist
+
+3. *.log
+   - Descripción: Archivos de log (si existen)
+   - Acción: Pueden ser eliminados regularmente
+   - Comando: find . -name "*.log" -type f -delete
+
+4. .tsbuildinfo
+   - Descripción: Caché de compilación de TypeScript
+   - Acción: Puede ser eliminado si se sospecha de problemas de compilación
+   - Comando: rm -f .tsbuildinfo
+
+5. .cache/
+   - Descripción: Carpeta de caché (si existe)
+   - Acción: Puede ser eliminada para liberar espacio
+   - Comando: rm -rf .cache
+
+Nota: Antes de eliminar cualquier archivo o carpeta, asegúrese de que no contenga información importante y considere hacer una copia de seguridad del proyecto.
+
+Para mantener el proyecto limpio, considere agregar estos archivos y carpetas a su archivo .gitignore si aún no están incluidos.
+
